@@ -10,15 +10,15 @@ I build backend systems in Java and Spring Boot: REST APIs, authentication, paym
 
 ## 🔭 What I'm working on
 
-- ☕ **Java & Spring Boot**: migrating Clama's backend from Django to Java 27 + Spring Boot 4, with a gated, reversible cutover.
+- ☕ **Java & Spring Boot**: evolving Clama's backend, which I migrated from Django to Java 27 + Spring Boot 4 (in production since November 2026).
 - 🚀 **Products of my own**: building and running [Clama](https://clama.me) and [Bora](https://www.borajuntos.app) in production, payments included.
 - ☁️ **Cloud**: AWS, Docker and CI/CD for Java services.
 
 ## 🚀 Featured projects
 
 ### 🙏 [Clama](https://clama.me): *personalized prayer platform*
-Users send a prayer request and get a personalized pastoral reply with Bible verses, generated with AI. The backend is being migrated from Django to **Java 27 + Spring Boot 4**: Spring Security with JWT in httpOnly cookies, Spring Data JPA, Flyway, db-scheduler as a job queue (replacing Celery + Redis), Mercado Pago payments, Testcontainers integration tests and contract replays against the legacy API.
-`Java · Spring Boot · PostgreSQL · Flyway · Testcontainers · React`
+Users send a prayer request and get a personalized pastoral reply with Bible verses, generated with AI. I migrated the backend from Django to **Java 27 + Spring Boot 4**, in production since November 2026: a modular monolith with Spring Modulith, server-side sessions with Spring Security, Spring Data JPA, Flyway, db-scheduler as a Postgres-backed job queue (replacing Celery + Redis), Mercado Pago payments and Testcontainers integration tests. [Backend code](https://github.com/PedroVasconcelos18/clama-api)
+`Java · Spring Boot · Spring Modulith · PostgreSQL · Flyway · Testcontainers · React`
 
 ### 🤝 [Bora](https://www.borajuntos.app): *group habit challenges*
 Your group agrees on a healthy habit, posts proof every day and keeps each other on track. Contributions go through Pix with a flat fee. It has a REST API with JWT auth, cron jobs that close challenges and pick the winners, Mercado Pago integration and S3 storage for the daily proof photos.
